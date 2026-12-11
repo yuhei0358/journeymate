@@ -53,7 +53,7 @@ export interface SiteContent {
     email: string;
     emailCta: string;
   };
-  footer: { tagline: string; copyright: string };
+  footer: { tagline: string; copyright: string; privacy: string };
 }
 
 const ja: SiteContent = {
@@ -162,6 +162,7 @@ const ja: SiteContent = {
   footer: {
     tagline: "九州を、もっと楽しむ旅へ。",
     copyright: "© 2026 Journeymate, Inc.",
+    privacy: "プライバシーポリシー",
   },
 };
 
@@ -271,6 +272,7 @@ const en: SiteContent = {
   footer: {
     tagline: "Enjoy Kyushu, your way.",
     copyright: "© 2026 Journeymate, Inc.",
+    privacy: "Privacy Policy",
   },
 };
 

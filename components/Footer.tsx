@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { SiteContent } from "@/lib/content";
 
 export default function Footer({ c }: { c: SiteContent }) {
@@ -21,8 +22,16 @@ export default function Footer({ c }: { c: SiteContent }) {
             ))}
           </nav>
         </div>
-        <div className="mt-8 border-t border-white/10 pt-6 text-xs text-white/50">
-          {c.footer.copyright}
+        <div className="mt-8 flex flex-col gap-3 border-t border-white/10 pt-6 text-xs text-white/50 md:flex-row md:items-center md:justify-between">
+          <div>{c.footer.copyright}</div>
+          <nav className="flex flex-wrap gap-x-5 gap-y-1">
+            <Link href="/kyushu-go/privacy" className="transition-colors hover:text-white">
+              KYUSHU GO {c.footer.privacy}
+            </Link>
+            <Link href="/kansai-go/privacy" className="transition-colors hover:text-white">
+              KANSAI GO {c.footer.privacy}
+            </Link>
+          </nav>
         </div>
       </div>
     </footer>
